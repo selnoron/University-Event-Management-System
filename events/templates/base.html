@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Campus events</title>
+<style>
+body{background:#f4f6fa;color:#17294c;font:17px/1.5 system-ui;margin:6vh auto;padding:0 5%;max-width:780px}
+article{background:white;border:1px solid #dae2ee;padding:24px;border-radius:18px;margin:18px 0}
+button,input{padding:12px;border:1px solid #cad5e4;border-radius:9px;font:inherit;max-width:85%}
+button{background:#244ecd;color:white;cursor:pointer}small,b,a{color:#086858}h2{margin:6px 0}
+nav{display:flex;align-items:center;justify-content:space-between}a{display:inline-block;margin-top:12px}
+</style><nav><b>AITU / Campus events</b>{% if user.is_authenticated %}<form method="post" action="/logout/">{% csrf_token %}{{ user }} <button>Sign out</button></form>{% endif %}</nav>
+{% for m in messages %}<p role="status">{{ m }}</p>{% endfor %}{% block body %}{% endblock %}</html>

@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% block body %}<a href="/">All events</a><article><h1>{{ event.title }}</h1>
+{% for r in event.registration_set.all %}<p>{{ r.student.username }}</p>{% empty %}No participants yet.{% endfor %}</article>{% endblock %}

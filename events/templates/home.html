@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block body %}
+<h1>Upcoming events</h1><form><input name="q" placeholder="Event title" aria-label="Event title" value="{{ q }}"> <button>Search</button></form>
+{% for e in events %}<article><small>{{ e.club.name }} / Free admission</small>
+<h2>{{ e.title }}</h2>{{ e.starts }} · Astana time
+<p>{{ e.registration_set.count }} of {{ e.capacity }} seats taken</p>
+<form method="post" action="/events/{{ e.pk }}/">{% csrf_token %}
+{% if e.pk in joined %}<button name="action" value="cancel">Cancel registration</button>
+{% else %}<button>Register</button>{% endif %}</form>
+{% if e.club.owner_id == user.pk %}<a href="/events/{{ e.pk }}/roster/">View participants</a>{% endif %}</article>
+{% empty %}<p>No matching events.</p>{% endfor %}{% endblock %}
