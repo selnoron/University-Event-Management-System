@@ -10,7 +10,6 @@ from .models import Event, Registration
 
 @transaction.atomic
 def reserve(event_id, student_id, cancel=False):
-    # Lock the parent even when no registration rows exist yet.
     event = get_object_or_404(Event.objects.select_for_update(), pk=event_id)
     if event.starts <= timezone.now():
         return "Closed"

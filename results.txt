@@ -34,7 +34,7 @@ test_login_search_cancel (events.tests.Workflow.test_login_search_cancel) ... ok
 test_unique (events.tests.Workflow.test_unique) ... ok
 
 ----------------------------------------------------------------------
-Ran 4 tests in 10.041s
+Ran 4 tests in 2.053s
 
 OK
 Destroying test database for alias 'default' ('test-campus.sqlite3')...
