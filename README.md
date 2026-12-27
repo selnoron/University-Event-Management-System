@@ -21,10 +21,10 @@ ADR2 F8/N1. Scope roster queries by club owner. An organizer group alone would a
 ## Development record
 Protocol → initial migration and service → four local tests → PostgreSQL gate added to B3. See BACKLOG.md. Publishing, role grants, membership and attendance remain planned.
 
-## AI use
-AI helped plan the work, write the report and Django code, and run the tests.
+## AI Use Statement
+I used AI tools for planning and testing. I asked AI for help to write the report and Django code.
 
-Key requests (summarized and translated)
+## Key requests (summarized and translated)
 - Use Assignment 1 and the Assignment 2 brief as the starting point.
 - Prepare the report and implement the project on the local computer.
 - Publish the source and test evidence to GitHub.
